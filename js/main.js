@@ -10,7 +10,7 @@ document.getElementById('rok').textContent = new Date().getFullYear();
 
   function show() {
     img.src = 'img/' + photos[i] + '.webp';
-    img.alt = title + ' – foto ' + (i + 1);
+    img.alt = title + ', foto ' + (i + 1);
     cap.textContent = title + (photos.length > 1 ? '  ·  ' + (i + 1) + ' / ' + photos.length : '');
     const multi = photos.length > 1;
     lb.querySelector('.lb-prev').hidden = !multi;
@@ -68,7 +68,7 @@ document.getElementById('rok').textContent = new Date().getFullYear();
     }
     const body = 'Jméno: ' + jmeno + '\nTelefon: ' + tel + '\n\n' + form.zprava.value.trim();
     window.location.href = 'mailto:lkrist@seznam.cz?subject=' +
-      encodeURIComponent('Poptávka z webu – ' + jmeno) + '&body=' + encodeURIComponent(body);
+      encodeURIComponent('Poptávka z webu: ' + jmeno) + '&body=' + encodeURIComponent(body);
     form.hidden = true;
     document.getElementById('dekujeme').hidden = false;
   });
